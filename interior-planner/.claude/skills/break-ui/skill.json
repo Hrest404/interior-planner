@@ -1,0 +1,8 @@
+{
+  "id": "break-ui",
+  "name": "Break UI",
+  "description": "Проверяет, не ломается ли страница из-за длинных имён, пустых полей, больших чисел и других необычных данных.",
+  "sourceUrl": "https://github.com/emilkowalski/skills/tree/main/skills/break-ui",
+  "sourceRevision": "f1090bec277140d02ed202440185ad9d02ac1490",
+  "license": "MIT"
+}

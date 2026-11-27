@@ -1,0 +1,8 @@
+{
+  "id": "threejs-materials",
+  "name": "Three.js Materials",
+  "description": "Настраивает внешний вид 3D-объектов: цвет, блеск, прозрачность и реакцию на свет.",
+  "sourceUrl": "https://github.com/CloudAI-X/threejs-skills/tree/main/skills/threejs-materials",
+  "sourceRevision": "0e181866f095b5f06d005133876e926515390d95",
+  "license": "MIT"
+}

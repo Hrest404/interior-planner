@@ -1,0 +1,8 @@
+{
+  "id": "threejs-geometry",
+  "name": "Three.js Geometry",
+  "description": "Помогает создавать объёмные фигуры, надписи и сложные формы для 3D-сцены.",
+  "sourceUrl": "https://github.com/CloudAI-X/threejs-skills/tree/main/skills/threejs-geometry",
+  "sourceRevision": "0e181866f095b5f06d005133876e926515390d95",
+  "license": "MIT"
+}

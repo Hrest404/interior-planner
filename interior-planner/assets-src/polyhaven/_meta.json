@@ -1,0 +1,293 @@
+{
+ "sofa_03": {
+  "name": "Sofa 03",
+  "authors": {
+   "Fran Calvente": "All"
+  },
+  "dimensions": [
+   2731.17733001709,
+   925.0842034816742,
+   1118.2640366605483
+  ],
+  "files": [
+   "sofa_03_1k.gltf",
+   "textures/sofa_03_rough_1k.jpg",
+   "sofa_03.bin",
+   "textures/sofa_03_diff_1k.jpg",
+   "textures/sofa_03_nor_gl_1k.jpg"
+  ]
+ },
+ "Sofa_01": {
+  "name": "Sofa 01",
+  "authors": {
+   "Kirill Sannikov": "All"
+  },
+  "dimensions": [
+   1571.4675784111023,
+   658.0145359039307,
+   796.515051391907
+  ],
+  "files": [
+   "Sofa_01_1k.gltf",
+   "textures/Sofa_01_diff_1k.jpg",
+   "textures/Sofa_01_nor_gl_1k.jpg",
+   "Sofa_01.bin",
+   "textures/Sofa_01_arm_1k.jpg"
+  ]
+ },
+ "modern_arm_chair_01": {
+  "name": "Modern Arm Chair 01",
+  "authors": {
+   "Vibrant Nordic": "All"
+  },
+  "dimensions": [
+   820.3444182872772,
+   986.5616858005524,
+   1022.8520567470696
+  ],
+  "files": [
+   "modern_arm_chair_01_1k.gltf",
+   "textures/modern_arm_chair_01_pillow_nor_gl_1k.jpg",
+   "textures/modern_arm_chair_01_legs_nor_gl_1k.jpg",
+   "textures/modern_arm_chair_01_pillow_arm_1k.jpg",
+   "textures/modern_arm_chair_01_legs_diff_1k.jpg",
+   "textures/modern_arm_chair_01_legs_arm_1k.jpg",
+   "modern_arm_chair_01.bin",
+   "textures/modern_arm_chair_01_pillow_diff_1k.jpg"
+  ]
+ },
+ "mid_century_lounge_chair": {
+  "name": "Mid Century Lounge Chair",
+  "authors": {
+   "Kuutti Siitonen": "All"
+  },
+  "dimensions": [
+   1008.6143612861633,
+   1190.310776233673,
+   1169.0847246776136
+  ],
+  "files": [
+   "mid_century_lounge_chair_1k.gltf",
+   "textures/mid_century_lounge_chair_nor_gl_1k.jpg",
+   "textures/mid_century_lounge_chair_diff_1k.jpg",
+   "textures/mid_century_lounge_chair_arm_1k.jpg",
+   "mid_century_lounge_chair.bin"
+  ]
+ },
+ "modern_coffee_table_01": {
+  "name": "Modern Coffee Table 01",
+  "authors": {
+   "Amin": "All"
+  },
+  "dimensions": [
+   1201.8300294876099,
+   600.0000834465027,
+   389.99998569488525
+  ],
+  "files": [
+   "modern_coffee_table_01_1k.gltf",
+   "modern_coffee_table_01.bin",
+   "textures/modern_coffee_table_01_rough_1k.jpg",
+   "textures/modern_coffee_table_01_diff_1k.jpg",
+   "textures/modern_coffee_table_01_nor_gl_1k.jpg"
+  ]
+ },
+ "side_table_01": {
+  "name": "Side Table 01",
+  "authors": {
+   "James Ray Cock": "All"
+  },
+  "dimensions": [
+   550.0000715255737,
+   450.00001788139343,
+   550.6622816901654
+  ],
+  "files": [
+   "side_table_01_1k.gltf",
+   "side_table_01.bin",
+   "textures/side_table_01_diff_1k.jpg",
+   "textures/side_table_01_nor_gl_1k.jpg",
+   "textures/side_table_01_arm_1k.jpg"
+  ]
+ },
+ "dining_table": {
+  "name": "Dining Table",
+  "authors": {
+   "Aron Łyczek": "All"
+  },
+  "dimensions": [
+   2255.895972251892,
+   1390.2360200881958,
+   876.989221200347
+  ],
+  "files": [
+   "dining_table_1k.gltf",
+   "textures/dining_table_nor_gl_1k.jpg",
+   "textures/dining_table_diff_1k.jpg",
+   "textures/dining_table_arm_1k.jpg",
+   "dining_table.bin"
+  ]
+ },
+ "dining_chair_02": {
+  "name": "Dining Chair 02",
+  "authors": {
+   "James Ray Cock": "All"
+  },
+  "dimensions": [
+   433.5707724094391,
+   576.4201134443283,
+   973.3776897192001
+  ],
+  "files": [
+   "dining_chair_02_1k.gltf",
+   "dining_chair_02.bin",
+   "textures/dining_chair_02_nor_gl_1k.jpg",
+   "textures/dining_chair_02_diff_1k.jpg",
+   "textures/dining_chair_02_arm_1k.jpg"
+  ]
+ },
+ "painted_wooden_nightstand": {
+  "name": "Painted Wooden Nightstand",
+  "authors": {
+   "Kirill Sannikov": "All"
+  },
+  "dimensions": [
+   504.5645833015442,
+   508.71600210666656,
+   615.5209708555738
+  ],
+  "files": [
+   "painted_wooden_nightstand_1k.gltf",
+   "textures/painted_wooden_nightstand_nor_gl_1k.jpg",
+   "painted_wooden_nightstand.bin",
+   "textures/painted_wooden_nightstand_arm_1k.jpg",
+   "textures/painted_wooden_nightstand_diff_1k.jpg"
+  ]
+ },
+ "modern_wooden_cabinet": {
+  "name": "Modern Wooden Cabinet",
+  "authors": {
+   "Patrik Pangerl": "All"
+  },
+  "dimensions": [
+   2440.0004148483276,
+   520.0000107288361,
+   680.1425069570541
+  ],
+  "files": [
+   "modern_wooden_cabinet_1k.gltf",
+   "modern_wooden_cabinet.bin",
+   "textures/modern_wooden_cabinet_nor_gl_1k.jpg",
+   "textures/modern_wooden_cabinet_arm_1k.jpg",
+   "textures/modern_wooden_cabinet_diff_1k.jpg"
+  ]
+ },
+ "Shelf_01": {
+  "name": "Shelf 01",
+  "authors": {
+   "Gabriel Radić": "All"
+  },
+  "dimensions": [
+   1003.443717956543,
+   256.9795063869833,
+   2080.310344696045
+  ],
+  "files": [
+   "Shelf_01_1k.gltf",
+   "textures/Shelf_01_diff_1k.jpg",
+   "Shelf_01.bin",
+   "textures/Shelf_01_nor_gl_1k.jpg",
+   "textures/Shelf_01_arm_1k.jpg"
+  ]
+ },
+ "drawer_cabinet": {
+  "name": "Drawer Cabinet",
+  "authors": {
+   "Ulan Cabanilla": "All"
+  },
+  "dimensions": [
+   1141.0778760910034,
+   488.08445036411285,
+   1881.253957748413
+  ],
+  "files": [
+   "drawer_cabinet_1k.gltf",
+   "textures/drawer_cabinet_arm_1k.jpg",
+   "textures/drawer_cabinet_nor_gl_1k.jpg",
+   "textures/drawer_cabinet_diff_1k.jpg",
+   "drawer_cabinet.bin"
+  ]
+ },
+ "Ottoman_01": {
+  "name": "Ottoman 01",
+  "authors": {
+   "Caspian Fortune": "All"
+  },
+  "dimensions": [
+   884.5577836036682,
+   621.1484670639038,
+   624.3239195573551
+  ],
+  "files": [
+   "Ottoman_01_1k.gltf",
+   "textures/Ottoman_01_arm_1k.jpg",
+   "Ottoman_01.bin",
+   "textures/Ottoman_01_diff_1k.jpg",
+   "textures/Ottoman_01_nor_gl_1k.jpg"
+  ]
+ },
+ "wooden_bookshelf_worn": {
+  "name": "Wooden Bookshelf Worn",
+  "authors": {
+   "Ulan Cabanilla": "All"
+  },
+  "dimensions": [
+   1373.95179271698,
+   581.3020169734955,
+   2063.442051410675
+  ],
+  "files": [
+   "wooden_bookshelf_worn_1k.gltf",
+   "textures/wooden_bookshelf_worn_nor_gl_1k.jpg",
+   "wooden_bookshelf_worn.bin",
+   "textures/wooden_bookshelf_worn_arm_1k.jpg",
+   "textures/wooden_bookshelf_worn_diff_1k.jpg"
+  ]
+ },
+ "painted_wooden_bench": {
+  "name": "Painted Wooden Bench",
+  "authors": {
+   "Kirill Sannikov": "All"
+  },
+  "dimensions": [
+   1164.9435758590698,
+   496.5430945158005,
+   889.2914750613272
+  ],
+  "files": [
+   "painted_wooden_bench_1k.gltf",
+   "textures/painted_wooden_bench_diff_1k.jpg",
+   "textures/painted_wooden_bench_nor_gl_1k.jpg",
+   "textures/painted_wooden_bench_arm_1k.jpg",
+   "painted_wooden_bench.bin"
+  ]
+ },
+ "ClassicConsole_01": {
+  "name": "Classic Console 01",
+  "authors": {
+   "Kirill Sannikov": "All"
+  },
+  "dimensions": [
+   1543.0203676223755,
+   589.2754197120667,
+   949.0714100943478
+  ],
+  "files": [
+   "ClassicConsole_01_1k.gltf",
+   "textures/ClassicConsole_01_nor_gl_1k.jpg",
+   "textures/ClassicConsole_01_arm_1k.jpg",
+   "ClassicConsole_01.bin",
+   "textures/ClassicConsole_01_diff_1k.jpg"
+  ]
+ }
+}

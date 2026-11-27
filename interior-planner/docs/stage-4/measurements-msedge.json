@@ -1,0 +1,73 @@
+{
+  "date": "2026-11-20T10:52:24.873Z",
+  "browser": "msedge 157.0.4341.60",
+  "gpuRenderer": "ANGLE (Intel, Intel(R) UHD Graphics 630 (0x00009BC8) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "viewport": "1920x1080",
+  "layout": [
+    {
+      "id": "sofa",
+      "catalogItemId": "fm-sofa-wood-legs",
+      "xCm": 210,
+      "zCm": 50,
+      "rotationDeg": 0
+    },
+    {
+      "id": "table",
+      "catalogItemId": "fm-coffee-table-walnut",
+      "xCm": 210,
+      "zCm": 170,
+      "rotationDeg": 0
+    },
+    {
+      "id": "chair-l",
+      "catalogItemId": "fm-armchair-midcentury",
+      "xCm": 70,
+      "zCm": 190,
+      "rotationDeg": 90
+    },
+    {
+      "id": "chair-r",
+      "catalogItemId": "fm-armchair-midcentury",
+      "xCm": 350,
+      "zCm": 190,
+      "rotationDeg": 270
+    }
+  ],
+  "sceneReadyMs": 1179,
+  "modelAppearMs": {
+    "sofa": 848,
+    "table": 848,
+    "chair-l": 1295,
+    "chair-r": 1300
+  },
+  "sceneSizesCm": {
+    "sofa": [
+      240,
+      66.9,
+      89.6
+    ],
+    "table": [
+      110,
+      44.6,
+      55.2
+    ],
+    "chair-l": [
+      90,
+      85.7,
+      80
+    ],
+    "chair-r": [
+      90,
+      85.7,
+      80
+    ]
+  },
+  "frames": {
+    "count": 181,
+    "fps": 36.3,
+    "p95Ms": 40.1,
+    "maxMs": 133.2
+  },
+  "jsHeapMb": 129,
+  "errors": []
+}

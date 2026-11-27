@@ -1,0 +1,8 @@
+{
+  "id": "threejs-loaders",
+  "name": "Three.js Loaders",
+  "description": "Помогает загрузить на страницу 3D-модели, изображения для них и окружение сцены.",
+  "sourceUrl": "https://github.com/CloudAI-X/threejs-skills/tree/main/skills/threejs-loaders",
+  "sourceRevision": "0e181866f095b5f06d005133876e926515390d95",
+  "license": "MIT"
+}

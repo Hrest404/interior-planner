@@ -1,0 +1,8 @@
+{
+  "id": "threejs-performance",
+  "name": "Three.js Performance",
+  "description": "Ищет, почему 3D-сцена тормозит, и помогает ускорить её работу.",
+  "sourceUrl": "https://github.com/CloudAI-X/threejs-skills/tree/main/skills/threejs-performance",
+  "sourceRevision": "0e181866f095b5f06d005133876e926515390d95",
+  "license": "MIT"
+}

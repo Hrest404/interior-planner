@@ -1,0 +1,8 @@
+{
+  "id": "frontend-design",
+  "name": "Frontend Design",
+  "description": "Помогает выбрать внешний вид сайта и оформить страницы так, чтобы они подходили задаче.",
+  "sourceUrl": "https://github.com/anthropics/skills/tree/main/skills/frontend-design",
+  "sourceRevision": "34040c9c568585f6929bedeaad110ad08f079624",
+  "license": "Apache-2.0"
+}
